@@ -24,8 +24,13 @@ public class Main {
             System.out.println(e.getMessage());
         }
 
-        System.out.println(standardPrint.toPrint(10));
-        System.out.println(economyPrint.toPrint(10));
-        System.out.println(premiumPrint.toPrint(10));
+        Console console = context.getBean(Console.class);
+        System.out.println(console.printToConsole(
+                standardPrint.getTitle(), 10, standardPrint.toPrint(10)));
+        System.out.println(console.printToConsole(
+                economyPrint.getTitle(), 10, economyPrint.toPrint(10)));
+        System.out.println(console.printToConsole(
+                premiumPrint.getTitle(), 10, premiumPrint.toPrint(10)));
+        context.close();
     }
 }

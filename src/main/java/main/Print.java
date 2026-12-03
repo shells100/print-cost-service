@@ -18,4 +18,8 @@ public class Print {
 
         return pricePerPage.multiply(new BigDecimal(pageAmount));
     }
+
+    public String getTitle() {
+        return this.title;
+    }
 }
