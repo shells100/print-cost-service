@@ -9,7 +9,16 @@ public class Main {
         System.out.println(standardPrint.toPrint(1));
         System.out.println(standardPrint.toPrint(5));
         System.out.println(standardPrint.toPrint(25));
-        System.out.println(standardPrint.toPrint(0));
-        System.out.println(standardPrint.toPrint(-5));
+
+        try {
+            System.out.println(standardPrint.toPrint(0));
+        } catch (IllegalArgumentException e) {
+            System.out.println(e.getMessage());
+        }
+        try {
+            System.out.println(standardPrint.toPrint(-5));
+        } catch (IllegalArgumentException e) {
+            System.out.println(e.getMessage());
+        }
     }
 }

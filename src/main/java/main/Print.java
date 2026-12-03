@@ -13,8 +13,7 @@ public class Print {
 
     public BigDecimal toPrint(int pageAmount) {
         if (pageAmount <= 0) {
-            System.out.println("Ошибка");
-            return null;
+            throw new IllegalArgumentException("Ошибка");
         }
 
         return pricePerPage.multiply(new BigDecimal(pageAmount));
